@@ -5,7 +5,7 @@
       <heading>Get started in Rule in the best way!</heading>
       <teaser>A beginner's guide to Rule covering deliverability setup, subscriber imports, Brand Style, email and SMS campaigns, integrations, and automations.</teaser>
       <url>https://help.rule.io/en/articles/472155-get-started-in-rule-in-the-best-way</url>
-      <image>https://help.rule.io/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a341921.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>GETTING STARTED, DELIVERABILITY, SUBSCRIBERS, CAMPAIGNS, AUTOMATIONS</tags>
@@ -14,7 +14,7 @@
       <heading>Custom HTML Block</heading>
       <teaser>Add your own code to the email editor with the Custom HTML block and auto-fill content from web page metadata.</teaser>
       <url>https://help.rule.io/en/articles/523287-custom-html-block</url>
-      <image>https://help.rule.io/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a34b1c6.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>EMAIL EDITOR, CUSTOM HTML, BLOCKS</tags>
@@ -23,7 +23,7 @@
       <heading>Variants</heading>
       <teaser>How to build several versions of a campaign for different recipient groups and how their send priority works.</teaser>
       <url>https://help.rule.io/en/articles/823420-variants</url>
-      <image>https://help.rule.io/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a357948.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>CAMPAIGNS, VARIANTS, RECIPIENT GROUPS</tags>
@@ -32,7 +32,7 @@
       <heading>How does the Image Bank work?</heading>
       <teaser>Find the Image Bank under Content, create and name folders, move images between them, and insert images into campaigns.</teaser>
       <url>https://help.rule.io/en/articles/349461-how-does-the-image-bank-work</url>
-      <image>https://help.rule.io/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a35cf5e.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>IMAGE BANK, IMAGES, CONTENT</tags>
@@ -41,7 +41,7 @@
       <heading>Rule MCP</heading>
       <teaser>Connect Rule to an AI assistant like Claude to build campaigns, automations, and brand styles through conversation, and check results.</teaser>
       <url>https://help.rule.io/en/articles/835321-rule-mcp</url>
-      <image>https://help.rule.io/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a35b87f.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>MCP, AI, INTEGRATIONS, AUTOMATIONS</tags>
@@ -50,7 +50,7 @@
       <heading>Setting up "Direct retrieval"</heading>
       <teaser>Build a bare HTML page and insert its link into Rule emails so content is pulled in automatically at send time.</teaser>
       <url>https://help.rule.io/en/articles/349460-setting-up-direct-retrieval</url>
-      <image>https://intercom-help.eu/rule-communication---nordic-ab/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a360fd4.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>DIRECT RETRIEVAL, HTML, DYNAMIC CONTENT</tags>
@@ -59,7 +59,7 @@
       <heading>How to set up Drag &amp; drop</heading>
       <teaser>Add Open Graph tags to your website so content dragged into Rule campaign blocks is pulled in automatically.</teaser>
       <url>https://help.rule.io/en/articles/349453-how-to-set-up-drag-drop</url>
-      <image>https://help.rule.io/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a3660e8.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>DRAG-AND-DROP, OPEN GRAPH, CONTENT</tags>
@@ -68,7 +68,7 @@
       <heading>Subscribers</heading>
       <teaser>Manage subscriber statuses such as Pending, Active, Unsubscribed, and Blocked, and block or unblock subscribers across email and SMS.</teaser>
       <url>https://help.rule.io/en/articles/348279-subscribers</url>
-      <image>https://intercom-help.eu/rule-communication---nordic-ab/assets/favicon</image>
+      <image>https://s3-eu-west-1.amazonaws.com/img.rule.io/7076/6b0844a3660e8.jpg</image>
       <updated>2026-11-25</updated>
       <author>Rule Communication</author>
       <tags>SUBSCRIBERS, STATUSES, BLOCKING</tags>
